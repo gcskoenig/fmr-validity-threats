@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+
+# OS and editors
+.DS_Store
+.vscode/
+.idea/
+
+# Experiment outputs that are too large for git
+checkpoints/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+slurm-*.out
